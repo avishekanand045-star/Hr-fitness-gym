@@ -1,0 +1,6 @@
+{
+  "name": "HR Fitness Dumka",
+  "description": "Modern premium fitness & bodybuilding gym in Dumka, Jharkhand with elite equipment, certified trainers, personalized workout plans, and membership management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
